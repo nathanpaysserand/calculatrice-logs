@@ -1,0 +1,8 @@
+2026-02-12 10:35:55,231 - INFO - Démarrage de la calculatrice
+2026-02-12 10:35:58,908 - INFO - Addition de 1.0 et 2.0
+2026-02-12 10:35:58,915 - INFO - Division de 1.0 par 2.0
+2026-02-12 10:35:58,915 - INFO - Fin de la calculatrice
+2026-02-12 10:38:19,869 - INFO - Démarrage de la calculatrice
+2026-02-12 10:38:22,631 - INFO - Addition de 1.0 et 0.0
+2026-02-12 10:38:22,631 - ERROR - Division par zéro tentée
+2026-02-12 10:38:22,631 - INFO - Fin de la calculatrice
