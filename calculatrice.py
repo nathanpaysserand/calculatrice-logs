@@ -6,28 +6,31 @@ logging.basicConfig(
     format="%(asctime)s - %(levelname)s - %(message)s"
 )
 
-logging.info("Démarrage de la calculatrice")
+logging.info("Programme démarré")
+
 
 def addition(a, b):
-    logging.info(f"Addition de {a} et {b}")
     return a + b
+
+logging.info("Calcul addition")
 
 def division(a, b):
     if b == 0:
-        logging.error("Division par zéro tentée")
         return None
-    logging.info(f"Division de {a} par {b}")
     return a / b
+
+logging.info("Calcul division")
 
 x = float(input("Premier nombre : "))
 y = float(input("Second nombre : "))
 
 resultat_addition = addition(x, y)
-print("Résultat de l'addition :", resultat_addition)
+logging.info("Résultat de l'addition : %s", resultat_addition)
 
 resultat_division = division(x, y)
 if resultat_division is not None:
-    print("Résultat de la division :", resultat_division)
+    logging.info("Résultat de la division : %s", resultat_division)
 else:
-    print("Division impossible")
-logging.info("Fin de la calculatrice")
+    logging.error("Division impossible")
+
+logging.info("Programme terminé")
